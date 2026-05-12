@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio - Nguyễn Tấn Thiên Bảo</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="hero-section">
+        <div class="hero-overlay"></div>
+        <div class="stars" id="starfield"></div>
+        <div class="container hero-grid">
+            <div class="hero-copy scroll-reveal">
+                <span class="eyebrow">Portfolio UI/UX</span>
+                <h1>Nguyễn Tấn Thiên Bảo</h1>
+                <p id="hero-tagline" class="hero-tagline">"Sáng tạo không bao giờ có giới hạn và thành công của mỗi người là khác nhau."</p>
+                <div class="hero-actions">
+                    <a href="/cv" class="btn btn-primary">📄 Tải CV</a>
+                    <a href="#contact" class="btn btn-secondary">📬 Hợp tác ngay</a>
+                </div>
+                <div class="quick-links">
+                    <a href="/projects">📂 Dự án</a>
+                    <a href="/certificates">📜 Chứng chỉ</a>
+                    <a href="/cv">📄 CV</a>
+                    <a href="/contact">📬 Liên hệ</a>
+                </div>
+            </div>
+
+            <aside class="hero-card scroll-reveal">
+                <div class="profile-frame">
+                    <img id="avatar" src="https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?w=150&h=150&fit=crop&crop=face" alt="Avatar" onclick="uploadAvatar()">
+                </div>
+                <button class="upload-avatar-btn" type="button" onclick="uploadAvatar()">Thay ảnh cá nhân</button>
+                <div class="profile-summary">
+                    <h2>Thông tin nhanh</h2>
+                    <ul>
+                        <li><strong>Ngày sinh:</strong> 28/02/2006</li>
+                        <li><strong>Địa chỉ:</strong> TP. Hồ Chí Minh</li>
+                        <li><strong>Học vấn:</strong> Sinh viên năm 2 - Đại học Gia Định</li>
+                        <li><strong>Định hướng:</strong> Thiết kế UI/UX</li>
+                    </ul>
+                </div>
+            </aside>
+        </div>
+    </header>
+
+    <nav class="primary-nav">
+        <div class="container nav-grid">
+            <a href="#about">Về tôi</a>
+            <a href="#skills">Kỹ năng</a>
+            <a href="#projects">Dự án</a>
+            <a href="#achievements">Thành tựu</a>
+            <a href="#contact">Liên hệ</a>
+            <a href="/projects">/projects</a>
+            <a href="/certificates">/certificates</a>
+            <a href="/cv">/cv</a>
+            <a href="/contact">/contact</a>
+        </div>
+    </nav>
+
+    <main>
+        <section id="about" class="section section-split">
+            <div class="container section-grid scroll-reveal">
+                <div>
+                    <span class="section-label">Giới thiệu</span>
+                    <h2>Về tôi</h2>
+                    <p>Tôi là một sinh viên đam mê thiết kế UI/UX. Tôi tạo ra trải nghiệm trực quan, tối giản và phù hợp với khách hàng. Mục tiêu là làm cho thương hiệu của bạn nổi bật và dễ tiếp cận.</p>
+                    <div class="info-grid">
+                        <div><strong>Họ tên</strong><span>Nguyễn Tấn Thiên Bảo</span></div>
+                        <div><strong>Học vấn</strong><span>Đại học Gia Định</span></div>
+                        <div><strong>Sinh sống</strong><span>TP. Hồ Chí Minh</span></div>
+                        <div><strong>Định hướng</strong><span>Thiết kế tại công ty thiết kế</span></div>
+                    </div>
+                </div>
+                <div class="about-card">
+                    <h3>Phong cách thiết kế</h3>
+                    <p>Tôi hướng tới sự thanh lịch, thân thiện và dễ tiếp cận. Màu sắc tông trầm nâu + xanh biển nhạt giúp website giữ được cảm giác chuyên nghiệp và ấm áp.</p>
+                    <div class="feature-list">
+                        <span>Thiết kế thân thiện nhà tuyển dụng</span>
+                        <span>Chi tiết rõ ràng</span>
+                        <span>Tương tác nhẹ nhàng</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="skills" class="section section-fade">
+            <div class="container">
+                <span class="section-label">Kỹ năng</span>
+                <h2>Danh mục kỹ năng</h2>
+                <div class="skills-grid scroll-reveal">
+                    <div class="skill-card">
+                        <h3>Photoshop</h3>
+                        <div class="progress-wrap"><span>85%</span><div class="progress-bar"><div class="progress" style="width:85%"></div></div></div>
+                    </div>
+                    <div class="skill-card">
+                        <h3>Illustrator</h3>
+                        <div class="progress-wrap"><span>80%</span><div class="progress-bar"><div class="progress" style="width:80%"></div></div></div>
+                    </div>
+                    <div class="skill-card">
+                        <h3>Tiếng Anh B2</h3>
+                        <div class="progress-wrap"><span>75%</span><div class="progress-bar"><div class="progress" style="width:75%"></div></div></div>
+                    </div>
+                    <div class="skill-card">
+                        <h3>Tiếng Anh Flyers</h3>
+                        <div class="progress-wrap"><span>60%</span><div class="progress-bar"><div class="progress" style="width:60%"></div></div></div>
+                    </div>
+                    <div class="skill-card">
+                        <h3>Kỹ năng mềm</h3>
+                        <ul class="badge-list">
+                            <li>Tiếp thu nhanh</li>
+                            <li>Teamwork</li>
+                            <li>Sáng tạo</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="section section-fade">
+            <div class="container">
+                <span class="section-label">Dự án</span>
+                <h2>Những dự án nổi bật</h2>
+                <div class="projects-grid scroll-reveal">
+                    <article class="project-card">
+                        <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=800&q=80" alt="Thiết kế logo">
+                        <div class="project-card-body">
+                            <h3>Thiết kế nhận diện thương hiệu</h3>
+                            <p>Thiết kế logo và bộ nhận diện cho thương hiệu thời trang trẻ trung, tối ưu cho mạng xã hội.</p>
+                            <p><strong>Vai trò:</strong> Designer</p>
+                            <a href="/projects" class="btn btn-outline">Xem thêm</a>
+                        </div>
+                    </article>
+                    <article class="project-card">
+                        <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=800&q=80" alt="Thiết kế website">
+                        <div class="project-card-body">
+                            <h3>Website Portfolio</h3>
+                            <p>Xây dựng giao diện website cá nhân phong cách hiện đại, hiển thị tốt trên desktop và mobile.</p>
+                            <p><strong>Vai trò:</strong> UI/UX Designer</p>
+                            <a href="/projects" class="btn btn-outline">Xem thêm</a>
+                        </div>
+                    </article>
+                    <article class="project-card">
+                        <img src="https://images.unsplash.com/photo-1581091870622-4e56e73a7f8f?auto=format&fit=crop&w=800&q=80" alt="App mobile">
+                        <div class="project-card-body">
+                            <h3>Ứng dụng mobile</h3>
+                            <p>Thiết kế giao diện app học tập với trải nghiệm thân thiện và màu sắc hài hòa.</p>
+                            <p><strong>Vai trò:</strong> UI/UX Designer</p>
+                            <a href="/projects" class="btn btn-outline">Xem thêm</a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="achievements" class="section section-fade">
+            <div class="container">
+                <span class="section-label">Thành tựu</span>
+                <h2>Ghi nhận & kinh nghiệm</h2>
+                <div class="achievements-grid scroll-reveal">
+                    <div class="achievement-card">
+                        <h3>Giải thưởng thiết kế sinh viên</h3>
+                        <p>Đạt giải nhất cuộc thi thiết kế logo của trường Đại học Gia Định.</p>
+                        <button class="achievement-btn">Xem chi tiết</button>
+                    </div>
+                    <div class="achievement-card">
+                        <h3>Chứng chỉ Photoshop</h3>
+                        <p>Hoàn thành khóa học Photoshop nâng cao, thực hành thiết kế poster và banner hiệu quả.</p>
+                        <button class="achievement-btn">Xem chi tiết</button>
+                    </div>
+                    <div class="achievement-card">
+                        <h3>Website Portfolio</h3>
+                        <p>Phát triển trang portfolio cá nhân với bố cục rõ ràng và tương tác đẹp mắt.</p>
+                        <button class="achievement-btn">Xem chi tiết</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="section section-fade">
+            <div class="container contact-grid scroll-reveal">
+                <div class="contact-card">
+                    <span class="section-label">Liên hệ</span>
+                    <h2>Let's build something great.</h2>
+                    <p>Nếu bạn cần nhân viên thiết kế UI/UX với phong cách gần gũi, chuyên nghiệp và dễ tiếp nhận, hãy liên hệ ngay.</p>
+                    <div class="contact-details">
+                        <div><strong>Email:</strong> baonguyen20155@gmail.com</div>
+                        <div><strong>Điện thoại:</strong> 0775 638 191</div>
+                        <div><strong>Mạng xã hội:</strong> Facebook, Instagram</div>
+                    </div>
+                    <div class="cta-buttons">
+                        <a href="mailto:baonguyen20155@gmail.com" class="btn btn-primary">Gửi email hợp tác</a>
+                        <a href="/cv" class="btn btn-secondary">Tải CV</a>
+                    </div>
+                </div>
+                <div class="contact-side">
+                    <div class="contact-box">
+                        <h3>Thông tin thêm</h3>
+                        <p>Chấp nhận làm việc freelance hoặc vị trí thực tập. Sẵn sàng học hỏi và phát triển cùng đội ngũ.</p>
+                        <ul>
+                            <li>Thiết kế trải nghiệm người dùng</li>
+                            <li>Thiết kế giao diện sáng tạo</li>
+                            <li>Thân thiện với nhà tuyển dụng</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <button id="contact-button" class="contact-button" title="Liên hệ nhanh">💬</button>
+
+    <footer>
+        <div class="container footer-grid scroll-reveal">
+            <p>&copy; 2026 Nguyễn Tấn Thiên Bảo. Thiết kế UI/UX cá nhân.</p>
+            <div class="footer-links">
+                <a href="/projects">Dự án</a>
+                <a href="/certificates">Chứng chỉ</a>
+                <a href="/cv">CV</a>
+                <a href="/contact">Liên hệ</a>
+            </div>
+        </div>
+    </footer>
+
+    <input type="file" id="avatar-input" accept="image/*" style="display:none;">
+    <script src="script.js"></script>
+</body>
+</html>
