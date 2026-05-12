@@ -1,7 +1,17 @@
 # UIUXX
 tôi nhờ AI tạo cho tôi 1 bản prompt mô tả Portfolio của cá nhân tôi
+
+
+
+
+
 tôi cần tạo 1 wedsite giới thiệu UI/UX về bản thân gồm những nội dung sao : họ tên là Nguyễn Tấn Thiên Bảo , câu mô tả ngắn mang dấu ấn cá nhân là : Sáng tạo không bao giờ có giới hạn và thành công của mỗi người là khác nhau. Giới thiệu bản thân : ngày tháng năm sinh28/02/2006 hiện sinh sống và làm việc ở Tp.HCM là sinh viên năm 2 của Đại Học Gia Định .Định hướng nghề nghiệp : tương lai sẽ đi làm ở công ty có liên quan tới thiết kế . Kỹ năng chính : biết sử dụng công cụ thiết kế như photoshop , illustrator, có bằng cấp 12 năm phổ thông, có bằng Tiếng Anh Flyer ở tiểu học và có bằng Tiếng Anh B2 ở trung học phổ thông,Phần dự án (Projects): Tên dự án; Mô tả ngắn; Hình ảnh minh họa (khuyến khích có sử dụng AI); Vai trò của sinh viên trong dự án; Phần thể hiện kỹ năng hoặc kinh nghiệm (Skills/Experience): trình bày bằng biểu đồ, sơ đồ, thẻ thông tin hoặc hình thức trực quan khác; Phần liên hệ (Contact): thông tin liên hệ và lời kêu gọi hành động rõ ràng. Yêu cầu thiết kế Website phải thể hiện được bản sắc cá nhân rõ ràng thông qua màu sắc, kiểu chữ và phong cách thiết kế; Giao diện thân thiện với nhà tuyển dụng: bố cục rõ ràng, dễ đọc, dễ tiếp cận thông tin; Đảm bảo khả năng hiển thị tốt trên nhiều thiết bị (responsive); Có tối thiểu một yếu tố tương tác (ví dụ: hiệu ứng chuyển động, hiệu ứng hover, chuyển đổi giao diện sáng/tối). có các nút truy cập vào từng thư mục. Tạo cho tôi 1 prompt chuẩn trên GitHub lệnh mà chat gpt đã viết
 KẾT QUẢ AI tạo:
+
+
+
+
+
 🎨 Website Portfolio UI/UX - Nguyễn Tấn Thiên Bảo
 📌 Yêu cầu tổng quan
 Tạo một website giới thiệu UI/UX cá nhân hoàn chỉnh (HTML/CSS/JS) với các nội dung và yêu cầu bên dưới. Website phải mang đậm bản sắc cá nhân, thân thiện với nhà tuyển dụng, responsive và có yếu tố tương tác.
